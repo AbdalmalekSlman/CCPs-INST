@@ -1,0 +1,9 @@
+{
+  "revision": "7906b977d634d8925a4d454f7d525e7bb5172fcb",
+  "platform": "linux",
+  "arch": "x64",
+  "node": "v24.22.3",
+  "target": "production",
+  "supabaseUrl": "https://tkofnsyqywhixuotbiet.supabase.co",
+  "publicKeySha256": "cff1eadccf0bf3ea1377426b4d960a6c70678c040efd23778aab070cb4105d1f"
+}
