@@ -1,8 +1,8 @@
 {
-  "revision": "86850ed25cf17994ff95e49ae3ec3cbc93c6d922",
+  "revision": "11d0194a889a8818d55877c98ba63af85ec52fe4",
   "platform": "linux",
   "arch": "x64",
-  "node": "v24.22.3",
+  "node": "v24.24.0",
   "target": "production",
   "supabaseUrl": "https://tkofnsyqywhixuotbiet.supabase.co",
   "publicKeySha256": "cff1eadccf0bf3ea1377426b4d960a6c70678c040efd23778aab070cb4105d1f"
